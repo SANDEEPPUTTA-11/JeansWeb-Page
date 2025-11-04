@@ -1,0 +1,191 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.Navbar{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    height: 40px;
+    justify-content: center;
+    align-content: center;
+    position: sticky;
+    top: 0%;
+    z-index: 20px;
+    background-color: white;
+}
+.Nav1{
+    display: grid;
+    grid-template-columns: repeat(8,100px);
+    list-style-type: none;
+    margin-right: 300px;
+    margin-left: 40px;
+}
+.Nav2{
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    list-style-type: none;
+}
+
+.Grid-Content{
+    /* border: 2px solid; */
+    display: grid;
+    grid-template-columns: repeat(4,300px);
+    grid-template-rows: repeat(4,400px);
+    gap: 20px;
+    justify-content: center;
+    align-content: center;
+}
+div{
+    /* border: 2px solid; */
+}
+.div1{
+    grid-column-start:1 ;
+    grid-row-start: 1;
+    grid-column-end:5 ;
+    grid-row-end: 3;
+    background-size: cover;
+    /* background-image: url("https://www.w3schools.com/w3images/jeans.jpg"); */
+}
+.div3{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans2.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div4{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans1.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div5{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans2.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div6{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans3.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div7{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans3.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div8{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans4.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+.div9{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans4.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.div10{
+    /* background-image: url("https://www.w3schools.com/w3images/jeans1.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.SubscribeClass{
+    background-color: black;
+    justify-content: center;
+    align-content: center;
+    margin-left: 130px;
+    margin-right: 130px;
+    height: 300px;
+
+}
+h1{
+    padding-top: 40px;
+    width: 150px;
+    color: white;
+    text-align: center;
+    margin-left: 15px;
+}
+.Input{
+    width: 1000px;
+    height: 40px;
+    font-size: 18px;
+    margin-left: 20px;
+}
+.Button{
+    background-color: red;
+    /* border: 2px solid; */
+    width: 120px;
+    height: 40px;
+    font-size: 18px;
+    color: white;
+    margin-left: 20px;
+    cursor: pointer;
+
+}
+p{
+    color: white;
+    margin-left: 20px;
+    font-size: 20px;
+}
+.Contact{
+    margin-left: 130px;
+    margin-right: 130px;
+    display: grid;
+    grid-template-columns: 300px 400px 1fr;
+    height: 400px;
+    background-color: rgb(234, 230, 230);
+
+}
+.Contact1{
+    padding-left: 20px;
+    padding-top: 20px;
+}
+input{
+    width: 250px;
+    height: 30px;
+    margin-bottom: 15px;
+}
+button{
+    width: 250px;
+    height: 30px;
+    text-align: center;
+    background-color: black;
+    color: white;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+.P{
+    padding-left: 20px; ;
+    color: black;
+}
+a{
+    /* padding-left:45% ; */
+    text-decoration-color: gray;
+    color: grey;
+}
+h3{
+    padding-top: 10px;
+    text-align: center;
+}
+.PP{
+    text-align: center;
+    line-height: 10px;
+    font-size: 15px;
+}
+.PPP{
+    text-align: center;
+    color: black;
+    font-size: 15px;
+    line-height: 30px;
+}
+footer{
+    height: 80px;
+    margin-left: 130px;
+    margin-right: 130px;
+    background-color: black;
+    color: white;
+}
+span{
+    font-size: 25px;
+    padding-left: 40%;
+    
+}
